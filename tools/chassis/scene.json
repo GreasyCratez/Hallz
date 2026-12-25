@@ -1,0 +1,901 @@
+{
+ "pages": [
+  {
+   "name": "hall",
+   "parts": [
+    {
+     "kind": "rack",
+     "q": [
+      4,
+      4,
+      1276,
+      90
+     ]
+    },
+    {
+     "kind": "remote",
+     "q": [
+      10,
+      97,
+      1270,
+      625
+     ],
+     "picture": "print_hall.png"
+    },
+    {
+     "kind": "glass",
+     "q": [
+      42,
+      112,
+      928,
+      258
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      275,
+      322,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      329,
+      318,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      361,
+      322,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      415,
+      318,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      447,
+      322,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      501,
+      318,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      533,
+      322,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      587,
+      318,
+      593
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      275,
+      627,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      329,
+      623,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      361,
+      627,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      415,
+      623,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      447,
+      627,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      501,
+      623,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      533,
+      627,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      587,
+      623,
+      593
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      816,
+      275,
+      932,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      656,
+      329,
+      928,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      816,
+      361,
+      932,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      656,
+      415,
+      928,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      816,
+      447,
+      932,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      656,
+      501,
+      928,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      816,
+      533,
+      932,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      656,
+      587,
+      928,
+      593
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      1122,
+      275,
+      1238,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      962,
+      329,
+      1234,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      1122,
+      361,
+      1238,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      962,
+      415,
+      1234,
+      421
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      107,
+      1094,
+      151
+     ],
+     "picture": "key_rhall.png",
+     "lit": "key_rhall_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      1102,
+      107,
+      1246,
+      151
+     ],
+     "picture": "key_hall.png",
+     "lit": "key_hall_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      159,
+      1094,
+      203
+     ],
+     "picture": "key_room.png",
+     "lit": "key_room_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      1102,
+      159,
+      1246,
+      203
+     ],
+     "picture": "key_plate.png",
+     "lit": "key_plate_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      211,
+      1246,
+      257
+     ],
+     "picture": "key_ambience.png",
+     "lit": "key_ambience_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      964,
+      484,
+      1232,
+      592
+     ],
+     "picture": "key_hold.png",
+     "lit": "key_hold_lit.png",
+     "petrol": true
+    }
+   ]
+  },
+  {
+   "name": "echoes",
+   "parts": [
+    {
+     "kind": "rack",
+     "q": [
+      4,
+      4,
+      1276,
+      90
+     ]
+    },
+    {
+     "kind": "remote",
+     "q": [
+      10,
+      97,
+      1270,
+      625
+     ],
+     "picture": "print_echoes.png"
+    },
+    {
+     "kind": "glass",
+     "q": [
+      42,
+      112,
+      928,
+      258
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      275,
+      322,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      329,
+      318,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      361,
+      322,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      415,
+      318,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      447,
+      322,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      501,
+      318,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      533,
+      322,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      587,
+      318,
+      593
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      275,
+      627,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      329,
+      623,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      361,
+      627,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      415,
+      623,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      447,
+      627,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      501,
+      623,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      533,
+      627,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      587,
+      623,
+      593
+     ]
+    },
+    {
+     "kind": "lamp",
+     "x": 945,
+     "y": 352,
+     "r": 10
+    },
+    {
+     "kind": "lamp",
+     "x": 945,
+     "y": 520,
+     "r": 10
+    },
+    {
+     "kind": "lamp",
+     "x": 832,
+     "y": 475,
+     "r": 10
+    },
+    {
+     "kind": "lamp",
+     "x": 832,
+     "y": 397,
+     "r": 10
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      107,
+      1094,
+      151
+     ],
+     "picture": "key_rhall.png",
+     "lit": "key_rhall_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      1102,
+      107,
+      1246,
+      151
+     ],
+     "picture": "key_hall.png",
+     "lit": "key_hall_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      159,
+      1094,
+      203
+     ],
+     "picture": "key_room.png",
+     "lit": "key_room_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      1102,
+      159,
+      1246,
+      203
+     ],
+     "picture": "key_plate.png",
+     "lit": "key_plate_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      211,
+      1246,
+      257
+     ],
+     "picture": "key_ambience.png",
+     "lit": "key_ambience_lit.png",
+     "petrol": false
+    }
+   ]
+  },
+  {
+   "name": "more",
+   "parts": [
+    {
+     "kind": "rack",
+     "q": [
+      4,
+      4,
+      1276,
+      90
+     ]
+    },
+    {
+     "kind": "remote",
+     "q": [
+      10,
+      97,
+      1270,
+      625
+     ],
+     "picture": "print_more.png"
+    },
+    {
+     "kind": "glass",
+     "q": [
+      42,
+      112,
+      928,
+      258
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      275,
+      322,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      329,
+      318,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      361,
+      322,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      415,
+      318,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      447,
+      322,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      501,
+      318,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      206,
+      533,
+      322,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      46,
+      587,
+      318,
+      593
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      275,
+      627,
+      307
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      329,
+      623,
+      335
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      361,
+      627,
+      393
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      415,
+      623,
+      421
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      447,
+      627,
+      479
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      501,
+      623,
+      507
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      511,
+      533,
+      627,
+      565
+     ]
+    },
+    {
+     "kind": "slot",
+     "q": [
+      351,
+      587,
+      623,
+      593
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      107,
+      1094,
+      151
+     ],
+     "picture": "key_rhall.png",
+     "lit": "key_rhall_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      1102,
+      107,
+      1246,
+      151
+     ],
+     "picture": "key_hall.png",
+     "lit": "key_hall_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      159,
+      1094,
+      203
+     ],
+     "picture": "key_room.png",
+     "lit": "key_room_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      1102,
+      159,
+      1246,
+      203
+     ],
+     "picture": "key_plate.png",
+     "lit": "key_plate_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      950,
+      211,
+      1246,
+      257
+     ],
+     "picture": "key_ambience.png",
+     "lit": "key_ambience_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      652,
+      306,
+      788,
+      356
+     ],
+     "picture": "key_reverb.png",
+     "lit": "key_reverb_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      796,
+      306,
+      932,
+      356
+     ],
+     "picture": "key_effects.png",
+     "lit": "key_effects_lit.png",
+     "petrol": false
+    },
+    {
+     "kind": "key",
+     "q": [
+      652,
+      402,
+      932,
+      452
+     ],
+     "picture": "key_engage.png",
+     "lit": "key_engage_lit.png",
+     "petrol": true
+    }
+   ]
+  }
+ ],
+ "cap": {
+  "size": [
+   34,
+   35
+  ]
+ }
+}

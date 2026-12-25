@@ -1,0 +1,28 @@
+{
+  "name": "Hallz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Hllz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "HALLZ",
+  "knobs": [
+    { "parameter": 2, "label": "Time" },
+    { "parameter": 5, "label": "Size" },
+    { "parameter": 14, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Shape" },
+    { "parameter": 4, "label": "Spread" },
+    { "parameter": 1, "label": "Algo" }
+  ],
+  "file32": "VST/hallz-arm32.so",
+  "file64": "VST/hallz-arm64.so",
+  "description": "The big studio hall of the 1980s with its remote on the desk. Five voicings: a hall whose taps wander at random without bending the pitch, a still hall, a room, a plate and an ambience. Shape and Spread draw how the reverb begins, from a crack to a sound that arrives backwards, and the red glass shows it. Diffused echoes, predelay in note values, hold, ducking and a BENT page of seven circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

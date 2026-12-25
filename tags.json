@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "hallz",
+  "kind": "effect",
+  "style": "reverb",
+  "family": "Verb",
+  "tags": ["hall", "room", "plate", "vintage", "digital", "rack", "freeze", "circuit-bent"],
+  "clap": ["audio-effect", "reverb", "stereo"],
+  "vst3": "Fx|Reverb"
+}
